@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "id": 115,
+      "title": "person1",
+      "description": "best friend num1",
+      "userId": 1
+    },
+    {
+      "id": 173,
+      "title": "person2",
+      "description": "best friend num2\n",
+      "userId": 1
+    },
+    {
+      "id": 89,
+      "title": "person3",
+      "description": "best friend num3",
+      "userId": 1
+    }
+  ]
+}
