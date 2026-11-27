@@ -47,7 +47,7 @@ npm start
 
 The frontend application will be available at:
 
-http://localhost:3001/
+`http://localhost:3001/`
 
 The React application will open in your browser.
 
